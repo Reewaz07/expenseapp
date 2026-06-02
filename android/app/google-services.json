@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1091967996944",
+    "project_id": "hamrobazar-e4835",
+    "storage_bucket": "hamrobazar-e4835.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1091967996944:android:dca6af82ee7631e811a695",
+        "android_client_info": {
+          "package_name": "com.example.hamro_bazar"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCNA7WFX31sL48u-I4ICLnB7GdvTtL5aE4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
